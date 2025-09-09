@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UI/UX Design Portfolio - Nakshathra</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 { margin: 0; }
+    nav {
+      background: #444;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 3rem 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+    h2 {
+      color: #0077b6;
+      margin-bottom: 1rem;
+    }
+    ul { line-height: 1.8; }
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 1.5rem;
+    }
+    /* Simple animations */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: 0.8s; }
+    .fade-in.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>UI/UX Digital Portfolio</h1>
+  <p>by Nakshathra | Dept. of Information Technology</p>
+</header>
+
+<nav>
+  <a href="#problem">Problem</a>
+  <a href="#overview">Overview</a>
+  <a href="#users">End Users</a>
+  <a href="#tools">Tools</a>
+  <a href="#layout">Layout</a>
+  <a href="#features">Features</a>
+  <a href="#results">Results</a>
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<section id="problem" class="fade-in">
+  <h2>Problem Statement</h2>
+  <ul>
+    <li>Poor navigation and confusing user flows</li>
+    <li>Lack of visual consistency</li>
+    <li>Low user engagement</li>
+    <li>Accessibility issues</li>
+    <li>Slow onboarding for new users</li>
+  </ul>
+  <p><strong>Need:</strong> Intuitive, aesthetic, and user-friendly digital products.</p>
+</section>
+
+<section id="overview" class="fade-in">
+  <h2>Project Overview</h2>
+  <p>This project focuses on UI/UX design principles to build digital interfaces that are:</p>
+  <ul>
+    <li>Easy to use</li>
+    <li>Visually appealing</li>
+    <li>Consistent across devices</li>
+    <li>Inclusive and accessible</li>
+  </ul>
+</section>
+
+<section id="users" class="fade-in">
+  <h2>End Users</h2>
+  <ul>
+    <li>Students – Academic & personal design projects</li>
+    <li>Recruiters – Evaluate design skills</li>
+    <li>Developers – Collaborate for implementation</li>
+    <li>Designers – Inspiration & creative exchange</li>
+  </ul>
+</section>
+
+<section id="tools" class="fade-in">
+  <h2>Tools & Technologies</h2>
+  <ul>
+    <li>Figma (UI Design & Prototyping)</li>
+    <li>Adobe XD (Wireframing)</li>
+    <li>Canva (Mockups & Presentations)</li>
+    <li>Photoshop (Graphic Design)</li>
+    <li>HTML, CSS, JavaScript (Implementation)</li>
+  </ul>
+</section>
+
+<section id="layout" class="fade-in">
+  <h2>Portfolio Design and Layout</h2>
+  <ul>
+    <li>Minimalist and modern look</li>
+    <li>Clear hierarchy (Typography & Colors)</li>
+    <li>Responsive grid system</li>
+    <li>Interactive prototypes</li>
+  </ul>
+</section>
+
+<section id="features" class="fade-in">
+  <h2>Features & Functionality</h2>
+  <ul>
+    <li>Interactive mockups</li>
+    <li>Dark/Light mode design samples</li>
+    <li>Accessibility-focused design</li>
+    <li>Mobile-first approach</li>
+    <li>Case study documentation</li>
+  </ul>
+</section>
+
+<section id="results" class="fade-in">
+  <h2>Results and Screenshots</h2>
+  <p>Include your design outputs here:</p>
+  <ul>
+    <li>Figma wireframes</li>
+    <li>Website/App mockups</li>
+    <li>Before vs After redesigns</li>
+    <li>Prototype previews</li>
+  </ul>
+</section>
+
+<section id="conclusion" class="fade-in">
+  <h2>Conclusion</h2>
+  <p>A well-structured digital portfolio demonstrates:</p>
+  <ul>
+    <li>Strong understanding of UI/UX principles</li>
+    <li>Practical application of tools</li>
+    <li>Readiness for placements and internships</li>
+    <li>Ability to create user-friendly digital experiences</li>
+  </ul>
+</section>
+
+<footer>
+  <p>📌 GitHub / Behance / Dribbble: <a href="#">Add your link</a></p>
+</footer>
+
+<script>
+  // Simple scroll animation
+  const faders = document.querySelectorAll('.fade-in');
+  window.addEventListener('scroll', () => {
+    faders.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        el.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
